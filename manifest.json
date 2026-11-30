@@ -1,7 +1,7 @@
 {
   "tool": "wbmigrate",
   "version": 1,
-  "created_at": "2026-11-30T12:30:08+08:00",
+  "created_at": "2026-11-30T17:58:47+08:00",
   "source": {
     "home": "C:\\Users\\56583\\.workbuddy",
     "user_id": "540ddffa-6bca-4ab9-b1be-802e2dda443b",
@@ -124,7 +124,7 @@
     "sessions": 22,
     "spaces": 5,
     "workspaces": 26,
-    "files": 409
+    "files": 418
   },
   "sessions": [
     {
@@ -151,19 +151,24 @@
       "encoded": "c-Users-56583-Desktop-hardware-foundations-lab",
       "title": "拉取B站电路原理视频内容",
       "status": "completed",
-      "updated_at": 1796010030980,
+      "updated_at": 1796016810987,
       "space_id": "834e7568-b524-4f35-ab82-c54bcf42369a",
       "files": [
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572.jsonl",
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_4iSmUarLsSmWXz0KQBIu7857-render.txt",
+        "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_CpCNUaTnP5Oys1YStHba0521-render.txt",
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_ET_S1cHivXmXYeWThcOtiKb0542-render.txt",
+        "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_EwIfzwBqhWfMeifShcmc8516-render.txt",
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_FlCL6vrUrSjV90Yav2ak1363-render.txt",
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_fmY6tCBkjqLR5xsRZTpd0782-render.txt",
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_Jz8BSqZUHofW8OBLI0pg6808-render.txt",
+        "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_kOK6SjEEfUSJ8coVVEi94986-render.txt",
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_NUM3L6h29dtzUGTQ8Q0w7973-render.txt",
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_oYC4ucrI8jidawUXiTZD9256-render.txt",
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_RPYI5T58mirTHE2NMD7a1430-render.txt",
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_00_TkEkP80MPqGXWqay8cbc4207-render.txt",
+        "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_01_1o5DBPpGEQ3GkQTGAEHm0666-render.txt",
+        "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572/tool-results/call_01_ln5maBDiHVR1zWOwT9NN4999-render.txt",
         "projects/c-Users-56583-Desktop-hardware-foundations-lab/46a885ad-1d1a-425c-802e-0fe2c123f572.file-rollback.ndjson",
         "index/artifact-index/46a885ad-1d1a-425c-802e-0fe2c123f572.json",
         "index/changes-index/46a885ad-1d1a-425c-802e-0fe2c123f572.json",
@@ -177,6 +182,8 @@
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/0bc11ffdadf14710@v4",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/0bc11ffdadf14710@v5",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/1555d641d07b9958@v2",
+        "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/1984a7c032d2f6a3@v2",
+        "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/23925f2867a9be54@v2",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/5c8ffd9b04d4e183@v2",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/5c8ffd9b04d4e183@v3",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/60965be6cb54a988@v2",
@@ -195,7 +202,9 @@
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/7d290682414c5f0c@v7",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/7d290682414c5f0c@v8",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/7d290682414c5f0c@v9",
+        "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/9f51cf0570767712@v1",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/a2df6ad72a6a65c8@v2",
+        "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/ab2ff6fd91d39569@v2",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/bce575f473663c77@v1",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/d946cff90222078e@v2",
         "index/file-history/46a885ad-1d1a-425c-802e-0fe2c123f572/d946cff90222078e@v3",
@@ -571,8 +580,8 @@
       "cwd": "C:/Users/56583/WorkBuddy/2026-11-17-09-55-25",
       "encoded": "c-Users-56583-WorkBuddy-2026-11-17-09-55-25",
       "title": "聊天记录存储位置与跨设备同步",
-      "status": "completed",
-      "updated_at": 1795772940394,
+      "status": "working",
+      "updated_at": 1796032572981,
       "space_id": null,
       "files": [
         "projects/c-Users-56583-WorkBuddy-2026-11-17-09-55-25/c946bcfb-2a08-4597-9cac-efe6bbe38f0c.jsonl",

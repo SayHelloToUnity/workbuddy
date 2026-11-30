@@ -7,6 +7,7 @@
 ```text
 hardware-foundations-lab/
 ├─ notes/        概念笔记
+│  └─ 电路原理/   《电路原理》105 集前 30 集逐集精讲（入口：00-索引.md）
 ├─ qa/           AI 问答整理
 ├─ experiments/  动手实验记录
 └─ resources/    资料和链接

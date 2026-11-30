@@ -708,6 +708,301 @@
       "revision": "027aff66-4c52-47ec-b38f-2c8d8fc86284",
       "detailRef": "cd_4f94dedd-3c36-4088-942f-271b0468989f.027aff66-4c52-47ec-b38f-2c8d8fc86284.json",
       "checkpointId": "01a22a89-fb59-764a-8e0b-272d090fb742"
+    },
+    {
+      "id": "46a885ad-1d1a-425c-802e-0fe2c123f572,01a22aea0dea7e9cbf02ef2e22db6c2a",
+      "conversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+      "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+      "summary": "40 个文件变更，+5615 −19",
+      "files": [
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第31集-回路电流法习题课.md",
+          "action": "create",
+          "additions": 131,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第32集-前三章复习一.md",
+          "action": "create",
+          "additions": 140,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第33集-前三章复习二.md",
+          "action": "create",
+          "additions": 140,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第34集-前三章复习三-受控源.md",
+          "action": "create",
+          "additions": 125,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第35集-前三章复习四.md",
+          "action": "modify",
+          "additions": 154,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第36集-叠加定理.md",
+          "action": "create",
+          "additions": 149,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第37集-叠加定理习题课.md",
+          "action": "create",
+          "additions": 145,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第38集-替代定理.md",
+          "action": "create",
+          "additions": 124,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第39集-戴维南定理.md",
+          "action": "modify",
+          "additions": 160,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第40集-戴维南定理习题课.md",
+          "action": "create",
+          "additions": 155,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第41集-诺顿定理.md",
+          "action": "create",
+          "additions": 137,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第42集-诺顿定理习题课.md",
+          "action": "create",
+          "additions": 131,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第43集-最大功率传输定理.md",
+          "action": "create",
+          "additions": 147,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第44集-最大功率习题课.md",
+          "action": "modify",
+          "additions": 147,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第45集-第四章复习五.md",
+          "action": "create",
+          "additions": 135,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第46集-第四章复习六.md",
+          "action": "create",
+          "additions": 134,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第47集-前四章综合练习.md",
+          "action": "create",
+          "additions": 144,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第48集-电容元件.md",
+          "action": "create",
+          "additions": 161,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第49集-电感元件.md",
+          "action": "create",
+          "additions": 154,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第50集-正弦交流电的基本概念.md",
+          "action": "create",
+          "additions": 172,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第51集-正弦交流电基本概念习题课.md",
+          "action": "create",
+          "additions": 115,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第52集-正弦量的相量表示.md",
+          "action": "create",
+          "additions": 169,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第53集-相量表示法习题课.md",
+          "action": "create",
+          "additions": 148,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第54集-纯电阻交流电路.md",
+          "action": "create",
+          "additions": 167,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第55集-纯电阻电路习题课.md",
+          "action": "create",
+          "additions": 83,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第56集-纯电感交流电路.md",
+          "action": "create",
+          "additions": 167,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第57集-纯电感电路习题课.md",
+          "action": "create",
+          "additions": 94,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第58集-纯电容交流电路.md",
+          "action": "create",
+          "additions": 159,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第59集-纯电容电路习题课.md",
+          "action": "create",
+          "additions": 118,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第60集-纯RLC电路复习一.md",
+          "action": "create",
+          "additions": 149,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第61集-纯RLC电路复习二.md",
+          "action": "create",
+          "additions": 131,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第62集-RLC串联电路.md",
+          "action": "create",
+          "additions": 187,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第63集-RLC串联习题课一.md",
+          "action": "create",
+          "additions": 147,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第64集-RLC串联习题课二.md",
+          "action": "create",
+          "additions": 125,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第65集-交流功率与功率因数.md",
+          "action": "create",
+          "additions": 180,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第66集-串联谐振.md",
+          "action": "create",
+          "additions": 173,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第67集-RLC并联电路.md",
+          "action": "create",
+          "additions": 169,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\第68集-电感线圈与电容并联谐振.md",
+          "action": "create",
+          "additions": 150,
+          "deletions": 0,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\notes\\电路原理\\00-索引.md",
+          "action": "modify",
+          "additions": 98,
+          "deletions": 18,
+          "detailStatus": "content-omitted-size"
+        },
+        {
+          "filePath": "C:\\Users\\56583\\Desktop\\hardware-foundations-lab\\README.md",
+          "action": "modify",
+          "additions": 1,
+          "deletions": 1,
+          "detailStatus": "content-omitted-size"
+        }
+      ],
+      "fileCount": 40,
+      "additions": 5615,
+      "deletions": 19,
+      "createdAt": 1796016402761,
+      "revision": "8e6a37ad-98e4-44f0-8c02-7f9bdd3b17c5",
+      "detailRef": "cd_f0108153-c23c-4f7e-b0c2-d7991f0ad3ac.8e6a37ad-98e4-44f0-8c02-7f9bdd3b17c5.json",
+      "checkpointId": "01a22af1-753a-7028-bfdc-d179009cfe2a"
     }
   ]
 }
