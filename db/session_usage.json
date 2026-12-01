@@ -84,13 +84,6 @@
     "credit_json": null
   },
   {
-    "session_id": "ad5e2f4f-47b5-4507-bfc6-c840a3daa9cf",
-    "used": 42098,
-    "size": 300000,
-    "updated_at": 1795502342944,
-    "credit_json": "{\"01a20c4295c676d99ce0c09e56843519\":2.4400000000000004}"
-  },
-  {
     "session_id": "c946bcfb-2a08-4597-9cac-efe6bbe38f0c",
     "used": 134856,
     "size": 300000,
