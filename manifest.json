@@ -1,7 +1,7 @@
 {
   "tool": "wbmigrate",
   "version": 1,
-  "created_at": "2026-12-02T08:30:05+08:00",
+  "created_at": "2026-12-02T12:30:10+08:00",
   "source": {
     "home": "C:\\Users\\56583\\.workbuddy",
     "user_id": "540ddffa-6bca-4ab9-b1be-802e2dda443b",
@@ -122,13 +122,17 @@
     {
       "cwd": "C:\\Users\\56583\\WorkBuddy\\2026-12-01-13-30-58",
       "last_opened_at": 1796103058078
+    },
+    {
+      "cwd": "C:\\Users\\56583\\WorkBuddy\\2026-12-02-10-23-42",
+      "last_opened_at": 1796178222885
     }
   ],
   "counts": {
-    "sessions": 23,
+    "sessions": 24,
     "spaces": 5,
-    "workspaces": 27,
-    "files": 424
+    "workspaces": 28,
+    "files": 426
   },
   "sessions": [
     {
@@ -775,6 +779,19 @@
         "projects/c-Users-56583-WorkBuddy-2026-12-01-13-30-58/e6201078-e8f7-4b73-9c5a-5be11c974757/tool-results/call_00_NeF5A1zKVfPxYlcocNke8650-render.txt",
         "projects/c-Users-56583-WorkBuddy-2026-12-01-13-30-58/e6201078-e8f7-4b73-9c5a-5be11c974757/subagents/agent-0ed87e2a-e966-4006-bd61-1598011db89d/tool-results/call_00_ET_EfIdDjRaNte9Brh9L31o1113-render.txt",
         "projects/c-Users-56583-WorkBuddy-2026-12-01-13-30-58/e6201078-e8f7-4b73-9c5a-5be11c974757.file-rollback.ndjson"
+      ]
+    },
+    {
+      "id": "2d028ae9-9dd5-428a-99b3-960a8727e0f4",
+      "cwd": "C:/Users/56583/WorkBuddy/2026-12-02-10-23-42",
+      "encoded": "c-Users-56583-WorkBuddy-2026-12-02-10-23-42",
+      "title": "询问卸载重装后聊天记录是否保留",
+      "status": "completed",
+      "updated_at": 1796178469104,
+      "space_id": null,
+      "files": [
+        "projects/c-Users-56583-WorkBuddy-2026-12-02-10-23-42/2d028ae9-9dd5-428a-99b3-960a8727e0f4.jsonl",
+        "projects/c-Users-56583-WorkBuddy-2026-12-02-10-23-42/2d028ae9-9dd5-428a-99b3-960a8727e0f4.file-rollback.ndjson"
       ]
     },
     {
