@@ -14,6 +14,13 @@
     "credit_json": "{\"01a234909f727cfc9a9ae5ddd6792d32\":4.2700000000000005}"
   },
   {
+    "session_id": "2d61cdf5-cabe-4772-8924-9e423ae16a5b",
+    "used": 38326,
+    "size": 300000,
+    "updated_at": 1796276934300,
+    "credit_json": "{\"01a23a6ddc7771829fb8fcf22e52bcd6\":1.4300000000000002,\"01a23a728a777ddbb3ee402c147f6724\":0.26}"
+  },
+  {
     "session_id": "3b9c8a3a-8e17-4ac0-bce1-36b52f81ac45",
     "used": 99875,
     "size": 300000,

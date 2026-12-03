@@ -1,7 +1,7 @@
 {
   "tool": "wbmigrate",
   "version": 1,
-  "created_at": "2026-12-03T12:30:10+08:00",
+  "created_at": "2026-12-03T18:30:10+08:00",
   "source": {
     "home": "C:\\Users\\56583\\.workbuddy",
     "user_id": "540ddffa-6bca-4ab9-b1be-802e2dda443b",
@@ -126,13 +126,17 @@
     {
       "cwd": "C:\\Users\\56583\\WorkBuddy\\2026-12-02-10-23-42",
       "last_opened_at": 1796178222885
+    },
+    {
+      "cwd": "C:\\Users\\56583\\WorkBuddy\\2026-12-03-13-43-28",
+      "last_opened_at": 1796276608065
     }
   ],
   "counts": {
-    "sessions": 24,
+    "sessions": 25,
     "spaces": 5,
-    "workspaces": 28,
-    "files": 426
+    "workspaces": 29,
+    "files": 428
   },
   "sessions": [
     {
@@ -792,6 +796,19 @@
       "files": [
         "projects/c-Users-56583-WorkBuddy-2026-12-02-10-23-42/2d028ae9-9dd5-428a-99b3-960a8727e0f4.jsonl",
         "projects/c-Users-56583-WorkBuddy-2026-12-02-10-23-42/2d028ae9-9dd5-428a-99b3-960a8727e0f4.file-rollback.ndjson"
+      ]
+    },
+    {
+      "id": "2d61cdf5-cabe-4772-8924-9e423ae16a5b",
+      "cwd": "C:/Users/56583/WorkBuddy/2026-12-03-13-43-28",
+      "encoded": "c-Users-56583-WorkBuddy-2026-12-03-13-43-28",
+      "title": "查看Unity Hub安装路径",
+      "status": "completed",
+      "updated_at": 1796276934302,
+      "space_id": null,
+      "files": [
+        "projects/c-Users-56583-WorkBuddy-2026-12-03-13-43-28/2d61cdf5-cabe-4772-8924-9e423ae16a5b.jsonl",
+        "projects/c-Users-56583-WorkBuddy-2026-12-03-13-43-28/2d61cdf5-cabe-4772-8924-9e423ae16a5b.file-rollback.ndjson"
       ]
     },
     {
