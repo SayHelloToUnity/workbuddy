@@ -1439,16 +1439,40 @@ def has_origin_main(gitroot: Path) -> bool:
     return code == 0
 
 
+CLEAN_MARKS = ("nothing to commit", "无文件要提交", "working tree clean")
+
+
+def _is_clean(out: str) -> bool:
+    return any(k in out for k in CLEAN_MARKS)
+
+
 def commit_all(gitroot: Path, msg: str) -> tuple[bool, str]:
-    run_git(["add", "-A"], gitroot)
+    """git add + commit。索引被占用（杀软扫描 / 并发进程）时 git 会失败且可能无输出，
+    这里做一次退避重试；失败信息带上退出码，便于事后定位而非只看到「失败：」。"""
+    code_add, out_add = run_git(["add", "-A"], gitroot)
+    if code_add != 0:
+        time.sleep(1.5)
+        code_add, out_add = run_git(["add", "-A"], gitroot)
+        if code_add != 0:
+            return False, f"git add 退出码 {code_add}：{out_add.strip() or '(无输出)'}"
+
     code, out = run_git(["commit", "-m", msg], gitroot)
     if code != 0 and ("user.email" in out or "tell me who you are" in out.lower()):
         code, out = run_git([*GIT_ID, "commit", "-m", msg], gitroot)
     if code == 0:
         return True, out
-    if "nothing to commit" in out or "无文件要提交" in out or "working tree clean" in out:
+    if _is_clean(out):
         return True, "nothing to commit"
-    return False, out
+
+    if not out.strip():
+        # 偶发空输出失败：退避后重试一次，仍失败才报错
+        time.sleep(2)
+        code, out = run_git(["commit", "-m", msg], gitroot)
+        if code == 0:
+            return True, out
+        if _is_clean(out):
+            return True, "nothing to commit"
+    return False, f"退出码 {code}：{out.strip() or '(git 无输出)'}"
 
 
 GIT_SSH_DEFAULT = "ssh -o BatchMode=yes -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20"
