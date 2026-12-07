@@ -1,7 +1,7 @@
 {
   "tool": "wbmigrate",
   "version": 1,
-  "created_at": "2026-12-07T12:30:09+08:00",
+  "created_at": "2026-12-07T13:21:52+08:00",
   "source": {
     "home": "C:\\Users\\56583\\.workbuddy",
     "user_id": "540ddffa-6bca-4ab9-b1be-802e2dda443b",
@@ -136,7 +136,7 @@
     "sessions": 25,
     "spaces": 5,
     "workspaces": 29,
-    "files": 428
+    "files": 431
   },
   "sessions": [
     {
@@ -592,8 +592,8 @@
       "cwd": "C:/Users/56583/WorkBuddy/2026-11-17-09-55-25",
       "encoded": "c-Users-56583-WorkBuddy-2026-11-17-09-55-25",
       "title": "聊天记录存储位置与跨设备同步",
-      "status": "completed",
-      "updated_at": 1796361375764,
+      "status": "working",
+      "updated_at": 1796620816567,
       "space_id": null,
       "files": [
         "projects/c-Users-56583-WorkBuddy-2026-11-17-09-55-25/c946bcfb-2a08-4597-9cac-efe6bbe38f0c.jsonl",
@@ -634,6 +634,9 @@
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v22",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v23",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v24",
+        "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v25",
+        "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v26",
+        "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v27",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v3",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v4",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v5",
