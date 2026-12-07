@@ -1794,7 +1794,7 @@ def cmd_sync(home: Path, args) -> None:
             run_git(["init"], gitroot)
         info(f"已初始化仓库：{gitroot}")
 
-    last_out = ""
+    last_code, last_out = 0, ""
     for attempt in range(1, 4):
         # 远端为准：先丢弃仓库里的本地快照，避免与远端分叉
         if has_origin_main(gitroot):
@@ -1842,17 +1842,27 @@ def cmd_sync(home: Path, args) -> None:
             info(f"已推送到远端（{host_slug()}）。")
             return
 
-        last_out = out
-        retryable = any(
+        last_code, last_out = code, out.strip()
+        # 凭据/仓库类错误重试无意义，直接报；其余一律视为可能瞬时（断网、休眠、
+        # 进程被系统或杀软中断——这类失败常常连一行输出都没有）。
+        fatal = any(
             k in out
-            for k in ("reject", "fetch first", "non-fast-forward", "remote contains work", "failed to push")
+            for k in (
+                "Permission denied",
+                "Authentication failed",
+                "Repository not found",
+                "could not read Username",
+                "Host key verification failed",
+            )
         )
-        if not retryable:
+        if fatal or attempt >= 3:
             break
-        info(f"远端有新提交，第 {attempt} 次重试…")
+        info(f"推送失败（退出码 {code}，输出 {len(out)} 字符），{5 * attempt} 秒后重试…")
+        time.sleep(5 * attempt)
 
+    empty_note = "，git 无任何输出" if not last_out else ""
     die(
-        "推送失败：\n"
+        f"推送失败（退出码 {last_code}{empty_note}）：\n"
         f"{last_out}\n\n"
         "排查顺序：\n"
         "  1) ssh -T git@github.com       确认 SSH 通道（应回 Hi <用户名>!）\n"
@@ -1868,7 +1878,10 @@ def cmd_sync(home: Path, args) -> None:
         "  然后重跑本脚本。\n"
         "\n"
         "若提示 Permission denied (publickey)：密钥未被 ssh 代理接管，\n"
-        "  执行 ssh-add \"%USERPROFILE%\\.ssh\\你的私钥\"，或改用无口令密钥。"
+        "  执行 ssh-add \"%USERPROFILE%\\.ssh\\你的私钥\"，或改用无口令密钥。\n"
+        "\n"
+        "若在睡眠/休眠边界上失败（退出码非 0 且无输出）：属系统挂起中断，\n"
+        "  唤醒后重跑即可，本地提交仍保留。"
     )
 
 
