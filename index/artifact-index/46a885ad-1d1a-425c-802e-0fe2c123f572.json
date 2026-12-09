@@ -1,47 +1,3430 @@
 {
   "version": 1,
-  "lastUpdated": 1795940994556,
+  "lastUpdated": 1796016803942,
   "artifacts": [
+    {
+      "name": "audio_dl.py",
+      "title": "audio_dl.py",
+      "mimeType": "text/plain",
+      "contentType": "code",
+      "language": "python",
+      "size": 1620,
+      "createdAt": 1794970230402,
+      "updatedAt": 1794970230403,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio_dl.py",
+      "_meta": {
+        "sourceTool": "Write",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_M2vhB53iaEdXCAJoDRYn1935",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ec8fb8327ab4a27ea8cba88023f3",
+        "codebuddy.ai/requestId": "01a1ec8fb8327ab4a27ea8cba88023f3",
+        "createdByRequestId": "01a1ec8fb8327ab4a27ea8cba88023f3",
+        "touchedByRequestIds": [
+          "01a1ec8fb8327ab4a27ea8cba88023f3"
+        ]
+      }
+    },
+    {
+      "name": "test_003.m4a",
+      "title": "test_003.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 2952103,
+      "createdAt": 1794970235693,
+      "updatedAt": 1794970235698,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/test_003.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ec8fb8327ab4a27ea8cba88023f3",
+        "codebuddy.ai/requestId": "01a1ec8fb8327ab4a27ea8cba88023f3",
+        "createdByRequestId": "01a1ec8fb8327ab4a27ea8cba88023f3",
+        "touchedByRequestIds": [
+          "01a1ec8fb8327ab4a27ea8cba88023f3",
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "fetch_meta.py",
+      "title": "fetch_meta.py",
+      "mimeType": "text/plain",
+      "contentType": "code",
+      "language": "python",
+      "size": 1302,
+      "createdAt": 1794970706980,
+      "updatedAt": 1794970706980,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/fetch_meta.py",
+      "_meta": {
+        "sourceTool": "Write",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_I10WLyM7guOtIng644BU7336",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ec9729f67c82b36250e02e52f1f2",
+        "codebuddy.ai/requestId": "01a1ec9729f67c82b36250e02e52f1f2",
+        "createdByRequestId": "01a1ec9729f67c82b36250e02e52f1f2",
+        "touchedByRequestIds": [
+          "01a1ec9729f67c82b36250e02e52f1f2"
+        ]
+      }
+    },
+    {
+      "name": "probe_conclusion.py",
+      "title": "probe_conclusion.py",
+      "mimeType": "text/plain",
+      "contentType": "code",
+      "language": "python",
+      "size": 2300,
+      "createdAt": 1794971603918,
+      "updatedAt": 1794971603920,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/probe_conclusion.py",
+      "_meta": {
+        "sourceTool": "Write",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_R5ZhGwmCqeoN4dJy4CKU0146",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "codebuddy.ai/requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "createdByRequestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "touchedByRequestIds": [
+          "01a1eca4e1f175fb97c027758d25ec83"
+        ]
+      }
+    },
+    {
+      "name": "asr_batch.py",
+      "title": "asr_batch.py",
+      "mimeType": "text/plain",
+      "contentType": "code",
+      "language": "python",
+      "size": 7053,
+      "createdAt": 1794971630100,
+      "updatedAt": 1794973776206,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/asr_batch.py",
+      "_meta": {
+        "sourceTool": "Edit",
+        "codebuddy.ai/toolName": "Edit",
+        "toolCallId": "call_00_ET_typwQTOJSXB8IGGGtCr53541",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "codebuddy.ai/requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "createdByRequestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "touchedByRequestIds": [
+          "01a1eca4e1f175fb97c027758d25ec83"
+        ]
+      }
+    },
+    {
+      "name": "电路原理105集内容梳理.md",
+      "title": "电路原理105集内容梳理.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 15927,
+      "createdAt": 1794971787570,
+      "updatedAt": 1794980318502,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86105%E9%9B%86%E5%86%85%E5%AE%B9%E6%A2%B3%E7%90%86.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_ET_vIUw7Yc6tBl9iEEniaEL9798",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "touchedByRequestIds": [
+          "01a1eca4e1f175fb97c027758d25ec83",
+          "01a1ed115fb373b3ab863267c5e9315e",
+          "01a22a7fede37810934214f0ba58bac4"
+        ]
+      }
+    },
+    {
+      "name": "p003.m4a",
+      "title": "p003.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 2952103,
+      "createdAt": 1794972552661,
+      "updatedAt": 1794972552668,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p003.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "codebuddy.ai/requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "createdByRequestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "touchedByRequestIds": [
+          "01a1eca4e1f175fb97c027758d25ec83",
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p001.m4a",
+      "title": "p001.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 5400992,
+      "createdAt": 1794972888410,
+      "updatedAt": 1794972888413,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p001.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "codebuddy.ai/requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "createdByRequestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "touchedByRequestIds": [
+          "01a1eca4e1f175fb97c027758d25ec83",
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p002.m4a",
+      "title": "p002.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 17288937,
+      "createdAt": 1794972951570,
+      "updatedAt": 1794972951578,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p002.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "codebuddy.ai/requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "createdByRequestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "touchedByRequestIds": [
+          "01a1eca4e1f175fb97c027758d25ec83",
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "run_all.sh",
+      "title": "run_all.sh",
+      "mimeType": "text/plain",
+      "contentType": "code",
+      "language": "shell",
+      "size": 701,
+      "createdAt": 1794973780088,
+      "updatedAt": 1794973780089,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/run_all.sh",
+      "_meta": {
+        "sourceTool": "Write",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_AQ3nmwjGNoXBdGelzP9w9168",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "codebuddy.ai/requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "createdByRequestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "touchedByRequestIds": [
+          "01a1eca4e1f175fb97c027758d25ec83"
+        ]
+      }
+    },
+    {
+      "name": "merge.py",
+      "title": "merge.py",
+      "mimeType": "text/plain",
+      "contentType": "code",
+      "language": "python",
+      "size": 1976,
+      "createdAt": 1794973786796,
+      "updatedAt": 1794980271345,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/merge.py",
+      "_meta": {
+        "sourceTool": "Write",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_ET_GsuDFAKjevQo0HEdSViq2791",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "codebuddy.ai/requestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "createdByRequestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "touchedByRequestIds": [
+          "01a1eca4e1f175fb97c027758d25ec83",
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "逐字讲稿合集.md",
+      "title": "逐字讲稿合集.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 1650332,
+      "createdAt": 1794974908329,
+      "updatedAt": 1794980299585,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/%E9%80%90%E5%AD%97%E8%AE%B2%E7%A8%BF%E5%90%88%E9%9B%86.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_ET_vIUw7Yc6tBl9iEEniaEL9798",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1eca4e1f175fb97c027758d25ec83",
+        "touchedByRequestIds": [
+          "01a1eca4e1f175fb97c027758d25ec83",
+          "01a1ed115fb373b3ab863267c5e9315e",
+          "01a22a7fede37810934214f0ba58bac4"
+        ]
+      }
+    },
+    {
+      "name": "p088.m4a",
+      "title": "p088.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 3887800,
+      "createdAt": 1794978748119,
+      "updatedAt": 1794978748122,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p088.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p089.m4a",
+      "title": "p089.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 3334265,
+      "createdAt": 1794978795102,
+      "updatedAt": 1794978795106,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p089.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p090.m4a",
+      "title": "p090.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 3683496,
+      "createdAt": 1794978835949,
+      "updatedAt": 1794978835952,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p090.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p091.m4a",
+      "title": "p091.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 8212224,
+      "createdAt": 1794978878914,
+      "updatedAt": 1794978878919,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p091.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p092.m4a",
+      "title": "p092.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 4514506,
+      "createdAt": 1794978968009,
+      "updatedAt": 1794978968012,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p092.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p093.m4a",
+      "title": "p093.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 5749631,
+      "createdAt": 1794979018113,
+      "updatedAt": 1794979018117,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p093.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p094.m4a",
+      "title": "p094.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 8026448,
+      "createdAt": 1794979080185,
+      "updatedAt": 1794979080190,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p094.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p095.m4a",
+      "title": "p095.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 8169167,
+      "createdAt": 1794979176400,
+      "updatedAt": 1794979176405,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p095.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p096.m4a",
+      "title": "p096.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 8566383,
+      "createdAt": 1794979268688,
+      "updatedAt": 1794979268693,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p096.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p097.m4a",
+      "title": "p097.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 4090662,
+      "createdAt": 1794979358715,
+      "updatedAt": 1794979358719,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p097.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p098.m4a",
+      "title": "p098.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 7246336,
+      "createdAt": 1794979405006,
+      "updatedAt": 1794979405009,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p098.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p099.m4a",
+      "title": "p099.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 4668015,
+      "createdAt": 1794979483284,
+      "updatedAt": 1794979483286,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p099.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p100.m4a",
+      "title": "p100.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 9308671,
+      "createdAt": 1794979536065,
+      "updatedAt": 1794979536068,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p100.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p101.m4a",
+      "title": "p101.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 7751468,
+      "createdAt": 1794979650557,
+      "updatedAt": 1794979650562,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p101.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p102.m4a",
+      "title": "p102.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 9083033,
+      "createdAt": 1794979744124,
+      "updatedAt": 1794979744131,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p102.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p103.m4a",
+      "title": "p103.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 9691758,
+      "createdAt": 1794979851214,
+      "updatedAt": 1794979851219,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p103.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p104.m4a",
+      "title": "p104.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 4496653,
+      "createdAt": 1794979976754,
+      "updatedAt": 1794979976761,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p104.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p105.m4a",
+      "title": "p105.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 2797474,
+      "createdAt": 1794980035050,
+      "updatedAt": 1794980035053,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p105.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "digest.py",
+      "title": "digest.py",
+      "mimeType": "text/plain",
+      "contentType": "code",
+      "language": "python",
+      "size": 2270,
+      "createdAt": 1794980236696,
+      "updatedAt": 1794980305782,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/digest.py",
+      "_meta": {
+        "sourceTool": "Write",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_vOqUVlg932fu4mzqjkjN9561",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "common.py",
+      "title": "common.py",
+      "mimeType": "text/plain",
+      "contentType": "code",
+      "language": "python",
+      "size": 1663,
+      "createdAt": 1794980258013,
+      "updatedAt": 1794980297328,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/common.py",
+      "_meta": {
+        "sourceTool": "Edit",
+        "codebuddy.ai/toolName": "Edit",
+        "toolCallId": "call_00_y6FTHzIRJCb4oFbRiEzg0734",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "逐集内容摘录.md",
+      "title": "逐集内容摘录.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 72574,
+      "createdAt": 1794980309843,
+      "updatedAt": 1794980309848,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/%E9%80%90%E9%9B%86%E5%86%85%E5%AE%B9%E6%91%98%E5%BD%95.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e",
+          "01a22a7fede37810934214f0ba58bac4"
+        ],
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_ET_vIUw7Yc6tBl9iEEniaEL9798"
+      }
+    },
+    {
+      "name": "p004.m4a",
+      "title": "p004.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 7672384,
+      "createdAt": 1794973632629,
+      "updatedAt": 1794973632633,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p004.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p005.m4a",
+      "title": "p005.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 3243274,
+      "createdAt": 1794973672936,
+      "updatedAt": 1794973672940,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p005.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p006.m4a",
+      "title": "p006.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 5409053,
+      "createdAt": 1794973692127,
+      "updatedAt": 1794973692131,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p006.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p007.m4a",
+      "title": "p007.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 9750038,
+      "createdAt": 1794973719442,
+      "updatedAt": 1794973719449,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p007.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p008.m4a",
+      "title": "p008.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 5581281,
+      "createdAt": 1794973724466,
+      "updatedAt": 1794973724469,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p008.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p009.m4a",
+      "title": "p009.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 6767522,
+      "createdAt": 1794973730211,
+      "updatedAt": 1794973730216,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p009.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p010.m4a",
+      "title": "p010.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 15962635,
+      "createdAt": 1794973734436,
+      "updatedAt": 1794973734443,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p010.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p012.m4a",
+      "title": "p012.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 6696646,
+      "createdAt": 1794973748041,
+      "updatedAt": 1794973748047,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p012.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p011.m4a",
+      "title": "p011.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 9079759,
+      "createdAt": 1794973744240,
+      "updatedAt": 1794973744243,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p011.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p013.m4a",
+      "title": "p013.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 8232011,
+      "createdAt": 1794973765718,
+      "updatedAt": 1794973765725,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p013.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p014.m4a",
+      "title": "p014.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 3929214,
+      "createdAt": 1794974227208,
+      "updatedAt": 1794974227210,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p014.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p015.m4a",
+      "title": "p015.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 5280086,
+      "createdAt": 1794974275306,
+      "updatedAt": 1794974275310,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p015.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p016.m4a",
+      "title": "p016.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 7837016,
+      "createdAt": 1794974336818,
+      "updatedAt": 1794974336822,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p016.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p017.m4a",
+      "title": "p017.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 9102581,
+      "createdAt": 1794974383122,
+      "updatedAt": 1794974383127,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p017.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p018.m4a",
+      "title": "p018.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 3512616,
+      "createdAt": 1794974437888,
+      "updatedAt": 1794974437891,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p018.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p019.m4a",
+      "title": "p019.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 6204564,
+      "createdAt": 1794974457756,
+      "updatedAt": 1794974457760,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p019.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p020.m4a",
+      "title": "p020.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 11250012,
+      "createdAt": 1794974496448,
+      "updatedAt": 1794974496453,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p020.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p021.m4a",
+      "title": "p021.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 14341462,
+      "createdAt": 1794974570372,
+      "updatedAt": 1794974570377,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p021.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p022.m4a",
+      "title": "p022.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 6748605,
+      "createdAt": 1794974655553,
+      "updatedAt": 1794974655556,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p022.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p023.m4a",
+      "title": "p023.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 12762336,
+      "createdAt": 1794974696214,
+      "updatedAt": 1794974696219,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p023.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p024.m4a",
+      "title": "p024.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 13513337,
+      "createdAt": 1794974768088,
+      "updatedAt": 1794974768095,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p024.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p025.m4a",
+      "title": "p025.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 8024485,
+      "createdAt": 1794974843007,
+      "updatedAt": 1794974843011,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p025.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p026.m4a",
+      "title": "p026.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 14113438,
+      "createdAt": 1794974887078,
+      "updatedAt": 1794974887083,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p026.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p027.m4a",
+      "title": "p027.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 6447430,
+      "createdAt": 1794974971485,
+      "updatedAt": 1794974971489,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p027.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p028.m4a",
+      "title": "p028.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 16052356,
+      "createdAt": 1794975008692,
+      "updatedAt": 1794975008699,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p028.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p029.m4a",
+      "title": "p029.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 14174356,
+      "createdAt": 1794975106816,
+      "updatedAt": 1794975106821,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p029.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p030.m4a",
+      "title": "p030.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 11033702,
+      "createdAt": 1794975196707,
+      "updatedAt": 1794975196712,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p030.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p031.m4a",
+      "title": "p031.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 10628645,
+      "createdAt": 1794975270013,
+      "updatedAt": 1794975270019,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p031.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p032.m4a",
+      "title": "p032.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 8022503,
+      "createdAt": 1794975329337,
+      "updatedAt": 1794975329340,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p032.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p033.m4a",
+      "title": "p033.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 12660063,
+      "createdAt": 1794975378897,
+      "updatedAt": 1794975378904,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p033.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p034.m4a",
+      "title": "p034.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 6855995,
+      "createdAt": 1794975457237,
+      "updatedAt": 1794975457243,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p034.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p035.m4a",
+      "title": "p035.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 20572494,
+      "createdAt": 1794975504416,
+      "updatedAt": 1794975504435,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p035.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p036.m4a",
+      "title": "p036.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 10989318,
+      "createdAt": 1794975641070,
+      "updatedAt": 1794975641079,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p036.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p037.m4a",
+      "title": "p037.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 7315174,
+      "createdAt": 1794975711737,
+      "updatedAt": 1794975711742,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p037.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p038.m4a",
+      "title": "p038.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 12108586,
+      "createdAt": 1794975761088,
+      "updatedAt": 1794975761092,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p038.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p039.m4a",
+      "title": "p039.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 10575263,
+      "createdAt": 1794975832247,
+      "updatedAt": 1794975832251,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p039.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p040.m4a",
+      "title": "p040.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 11689925,
+      "createdAt": 1794975899569,
+      "updatedAt": 1794975899573,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p040.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p041.m4a",
+      "title": "p041.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 10577444,
+      "createdAt": 1794975973786,
+      "updatedAt": 1794975973791,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p041.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p042.m4a",
+      "title": "p042.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 10097193,
+      "createdAt": 1794976037129,
+      "updatedAt": 1794976037133,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p042.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p043.m4a",
+      "title": "p043.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 8197190,
+      "createdAt": 1794976096472,
+      "updatedAt": 1794976096477,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p043.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p044.m4a",
+      "title": "p044.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 8457832,
+      "createdAt": 1794976142177,
+      "updatedAt": 1794976142181,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p044.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p045.m4a",
+      "title": "p045.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 9644158,
+      "createdAt": 1794976195001,
+      "updatedAt": 1794976195004,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p045.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p047.m4a",
+      "title": "p047.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 13229111,
+      "createdAt": 1794976351558,
+      "updatedAt": 1794976351563,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p047.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p046.m4a",
+      "title": "p046.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 16228427,
+      "createdAt": 1794976258282,
+      "updatedAt": 1794976258287,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p046.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p048.m4a",
+      "title": "p048.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 4644731,
+      "createdAt": 1794976438102,
+      "updatedAt": 1794976438104,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p048.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p049.m4a",
+      "title": "p049.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 6236133,
+      "createdAt": 1794976466681,
+      "updatedAt": 1794976466684,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p049.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p050.m4a",
+      "title": "p050.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 16125416,
+      "createdAt": 1794976505511,
+      "updatedAt": 1794976505517,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p050.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p051.m4a",
+      "title": "p051.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 5555769,
+      "createdAt": 1794976607001,
+      "updatedAt": 1794976607005,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p051.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p052.m4a",
+      "title": "p052.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 13478904,
+      "createdAt": 1794976642857,
+      "updatedAt": 1794976642861,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p052.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "p053.m4a",
+      "title": "p053.m4a",
+      "mimeType": "audio/m4a",
+      "contentType": "audio",
+      "size": 6194778,
+      "createdAt": 1794976721118,
+      "updatedAt": 1794976721123,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/bili/audio/p053.m4a",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "codebuddy.ai/requestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "createdByRequestId": "01a1ed115fb373b3ab863267c5e9315e",
+        "touchedByRequestIds": [
+          "01a1ed115fb373b3ab863267c5e9315e"
+        ]
+      }
+    },
+    {
+      "name": "00-索引.md",
+      "title": "00-索引.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 12113,
+      "createdAt": 1796009660081,
+      "updatedAt": 1796016762168,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/00-%E7%B4%A2%E5%BC%95.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_Qdftwmq7V2n5dB7VEPFu7342",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第01集-电路和电路模型.md",
+      "title": "第01集-电路和电路模型.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5998,
+      "createdAt": 1796009672965,
+      "updatedAt": 1796009672965,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC01%E9%9B%86-%E7%94%B5%E8%B7%AF%E5%92%8C%E7%94%B5%E8%B7%AF%E6%A8%A1%E5%9E%8B.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_jRqnFKTOU95aUvtahNxg8655"
+      }
+    },
+    {
+      "name": "第02集-电流电压的参考方向.md",
+      "title": "第02集-电流电压的参考方向.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5841,
+      "createdAt": 1796009685456,
+      "updatedAt": 1796009685457,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC02%E9%9B%86-%E7%94%B5%E6%B5%81%E7%94%B5%E5%8E%8B%E7%9A%84%E5%8F%82%E8%80%83%E6%96%B9%E5%90%91.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_ZsWQy1L5AO4qWAeMh2AP6896"
+      }
+    },
+    {
+      "name": "第03集-参考方向习题课.md",
+      "title": "第03集-参考方向习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 2815,
+      "createdAt": 1796009692381,
+      "updatedAt": 1796009692383,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC03%E9%9B%86-%E5%8F%82%E8%80%83%E6%96%B9%E5%90%91%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_IqLzVQPBw3BzRdLriYL78507",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第04集-电功率与电路元件.md",
+      "title": "第04集-电功率与电路元件.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5289,
+      "createdAt": 1796009704371,
+      "updatedAt": 1796009707755,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC04%E9%9B%86-%E7%94%B5%E5%8A%9F%E7%8E%87%E4%B8%8E%E7%94%B5%E8%B7%AF%E5%85%83%E4%BB%B6.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Edit",
+        "toolCallId": "call_00_ex103pCEQzdVvRjnaNCX5302"
+      }
+    },
+    {
+      "name": "第05集-功率与元件判定习题课.md",
+      "title": "第05集-功率与元件判定习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3770,
+      "createdAt": 1796009716339,
+      "updatedAt": 1796009716339,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC05%E9%9B%86-%E5%8A%9F%E7%8E%87%E4%B8%8E%E5%85%83%E4%BB%B6%E5%88%A4%E5%AE%9A%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_OFAiw3HdyHBxCZ2uuU230948"
+      }
+    },
+    {
+      "name": "第06集-电阻元件.md",
+      "title": "第06集-电阻元件.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4914,
+      "createdAt": 1796009728040,
+      "updatedAt": 1796009728042,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC06%E9%9B%86-%E7%94%B5%E9%98%BB%E5%85%83%E4%BB%B6.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_v8tdamsSU4jczjmzqE7J3174",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第07集-电压源和电流源.md",
+      "title": "第07集-电压源和电流源.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5279,
+      "createdAt": 1796009739067,
+      "updatedAt": 1796009739067,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC07%E9%9B%86-%E7%94%B5%E5%8E%8B%E6%BA%90%E5%92%8C%E7%94%B5%E6%B5%81%E6%BA%90.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_2tDDI4RvxNduqhUm7Sy70162"
+      }
+    },
+    {
+      "name": "第08集-电源与负载判定习题课.md",
+      "title": "第08集-电源与负载判定习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4433,
+      "createdAt": 1796009750426,
+      "updatedAt": 1796009750426,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC08%E9%9B%86-%E7%94%B5%E6%BA%90%E4%B8%8E%E8%B4%9F%E8%BD%BD%E5%88%A4%E5%AE%9A%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_GNJkhHsclGk8N5xKWXtR8684"
+      }
+    },
+    {
+      "name": "第09集-受控源.md",
+      "title": "第09集-受控源.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5568,
+      "createdAt": 1796009761288,
+      "updatedAt": 1796009761290,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC09%E9%9B%86-%E5%8F%97%E6%8E%A7%E6%BA%90.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_gZNTV9UTyJoF83b1HGq15271",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第10集-基尔霍夫定律.md",
+      "title": "第10集-基尔霍夫定律.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 6632,
+      "createdAt": 1796009774970,
+      "updatedAt": 1796009774971,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC10%E9%9B%86-%E5%9F%BA%E5%B0%94%E9%9C%8D%E5%A4%AB%E5%AE%9A%E5%BE%8B.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_ET_8cUfiG2eo37jAe1IUT6M4653"
+      }
+    },
+    {
+      "name": "第11集-KCL与KVL习题课.md",
+      "title": "第11集-KCL与KVL习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3826,
+      "createdAt": 1796009785200,
+      "updatedAt": 1796009785200,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC11%E9%9B%86-KCL%E4%B8%8EKVL%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_nUlNN4p9cjfL16rQtMOw9686"
+      }
+    },
+    {
+      "name": "第12集-第一章作业讲解一.md",
+      "title": "第12集-第一章作业讲解一.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3359,
+      "createdAt": 1796009792887,
+      "updatedAt": 1796009792887,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC12%E9%9B%86-%E7%AC%AC%E4%B8%80%E7%AB%A0%E4%BD%9C%E4%B8%9A%E8%AE%B2%E8%A7%A3%E4%B8%80.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_ZvdpynDgLDU4F6sFQ3UR1473",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第13集-第一章作业讲解二.md",
+      "title": "第13集-第一章作业讲解二.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3911,
+      "createdAt": 1796009802258,
+      "updatedAt": 1796009802259,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC13%E9%9B%86-%E7%AC%AC%E4%B8%80%E7%AB%A0%E4%BD%9C%E4%B8%9A%E8%AE%B2%E8%A7%A3%E4%BA%8C.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_VoCn5yJVIGml0ECsQrjm7087"
+      }
+    },
+    {
+      "name": "第14集-等效变换的概念.md",
+      "title": "第14集-等效变换的概念.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4724,
+      "createdAt": 1796009812604,
+      "updatedAt": 1796009812605,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC14%E9%9B%86-%E7%AD%89%E6%95%88%E5%8F%98%E6%8D%A2%E7%9A%84%E6%A6%82%E5%BF%B5.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_ecLVcLsQk5tQWUQxb3rL5793"
+      }
+    },
+    {
+      "name": "第15集-电阻的串并联.md",
+      "title": "第15集-电阻的串并联.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4816,
+      "createdAt": 1796009822772,
+      "updatedAt": 1796009822773,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC15%E9%9B%86-%E7%94%B5%E9%98%BB%E7%9A%84%E4%B8%B2%E5%B9%B6%E8%81%94.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_1F2k8MwDvcUnexU5Hu5w2356"
+      }
+    },
+    {
+      "name": "第16集-电阻的混联.md",
+      "title": "第16集-电阻的混联.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4728,
+      "createdAt": 1796009834484,
+      "updatedAt": 1796009834485,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC16%E9%9B%86-%E7%94%B5%E9%98%BB%E7%9A%84%E6%B7%B7%E8%81%94.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_KCsq7dq31zM6nOcbpH3n0656",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第17集-星三角变换.md",
+      "title": "第17集-星三角变换.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4803,
+      "createdAt": 1796009846451,
+      "updatedAt": 1796009846451,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC17%E9%9B%86-%E6%98%9F%E4%B8%89%E8%A7%92%E5%8F%98%E6%8D%A2.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_GRejvIyP2uZzuR292Mwf8053"
+      }
+    },
+    {
+      "name": "第18集-等效电阻习题课.md",
+      "title": "第18集-等效电阻习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3556,
+      "createdAt": 1796009856135,
+      "updatedAt": 1796009856140,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC18%E9%9B%86-%E7%AD%89%E6%95%88%E7%94%B5%E9%98%BB%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_hunWVvRcfVTRCHr2lisz6612",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第19集-电压源电流源的串并联.md",
+      "title": "第19集-电压源电流源的串并联.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5058,
+      "createdAt": 1796009866088,
+      "updatedAt": 1796009866089,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC19%E9%9B%86-%E7%94%B5%E5%8E%8B%E6%BA%90%E7%94%B5%E6%B5%81%E6%BA%90%E7%9A%84%E4%B8%B2%E5%B9%B6%E8%81%94.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_fHAHUDga1mQiL4O0rHeI1804",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第20集-实际电源的两种模型.md",
+      "title": "第20集-实际电源的两种模型.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 6227,
+      "createdAt": 1796009878466,
+      "updatedAt": 1796009878466,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC20%E9%9B%86-%E5%AE%9E%E9%99%85%E7%94%B5%E6%BA%90%E7%9A%84%E4%B8%A4%E7%A7%8D%E6%A8%A1%E5%9E%8B.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_ET_8cUfiG2eo37jAe1IUT6M4653"
+      }
+    },
+    {
+      "name": "第21集-电源变换习题课.md",
+      "title": "第21集-电源变换习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4102,
+      "createdAt": 1796009888123,
+      "updatedAt": 1796009888124,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC21%E9%9B%86-%E7%94%B5%E6%BA%90%E5%8F%98%E6%8D%A2%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_hFLgby0pIrKWplGTCDHs4158"
+      }
+    },
+    {
+      "name": "第22集-输入电阻.md",
+      "title": "第22集-输入电阻.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4990,
+      "createdAt": 1796009898414,
+      "updatedAt": 1796009898414,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC22%E9%9B%86-%E8%BE%93%E5%85%A5%E7%94%B5%E9%98%BB.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_JCBX6Qo2ZENLZHQZMGxu6778",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第23集-第二章习题课.md",
+      "title": "第23集-第二章习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3565,
+      "createdAt": 1796009908192,
+      "updatedAt": 1796010015389,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC23%E9%9B%86-%E7%AC%AC%E4%BA%8C%E7%AB%A0%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Edit",
+        "toolCallId": "call_00_h9DG7CAfS9kg64vbFdAx5060"
+      }
+    },
+    {
+      "name": "第24集-支路电流法.md",
+      "title": "第24集-支路电流法.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5368,
+      "createdAt": 1796009919383,
+      "updatedAt": 1796009919384,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC24%E9%9B%86-%E6%94%AF%E8%B7%AF%E7%94%B5%E6%B5%81%E6%B3%95.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_MnkN1e2H0jcan5m669230132",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第25集-支路电流法习题课.md",
+      "title": "第25集-支路电流法习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4477,
+      "createdAt": 1796009928535,
+      "updatedAt": 1796009942712,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC25%E9%9B%86-%E6%94%AF%E8%B7%AF%E7%94%B5%E6%B5%81%E6%B3%95%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Edit",
+        "toolCallId": "call_00_JNkDVaS6DmZl13kYqvqY6998",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第26集-网孔电流法.md",
+      "title": "第26集-网孔电流法.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5277,
+      "createdAt": 1796009954431,
+      "updatedAt": 1796009954431,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC26%E9%9B%86-%E7%BD%91%E5%AD%94%E7%94%B5%E6%B5%81%E6%B3%95.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_fczD3tOIwNqHYIDzKbPi8890"
+      }
+    },
+    {
+      "name": "第27集-网孔电流法习题课.md",
+      "title": "第27集-网孔电流法习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3985,
+      "createdAt": 1796009963266,
+      "updatedAt": 1796009963266,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC27%E9%9B%86-%E7%BD%91%E5%AD%94%E7%94%B5%E6%B5%81%E6%B3%95%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_i5qMXA6XCpY9fP246v9B2387",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第28集-结点电压法.md",
+      "title": "第28集-结点电压法.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5411,
+      "createdAt": 1796009975409,
+      "updatedAt": 1796009975413,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC28%E9%9B%86-%E7%BB%93%E7%82%B9%E7%94%B5%E5%8E%8B%E6%B3%95.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_ET_8cUfiG2eo37jAe1IUT6M4653",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第29集-结点电压法习题课.md",
+      "title": "第29集-结点电压法习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3973,
+      "createdAt": 1796009985821,
+      "updatedAt": 1796009985822,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC29%E9%9B%86-%E7%BB%93%E7%82%B9%E7%94%B5%E5%8E%8B%E6%B3%95%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_xLkBW9DUVkfHzjbg2wui0206",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
+    {
+      "name": "第30集-回路电流法.md",
+      "title": "第30集-回路电流法.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5209,
+      "createdAt": 1796009996469,
+      "updatedAt": 1796009996470,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC30%E9%9B%86-%E5%9B%9E%E8%B7%AF%E7%94%B5%E6%B5%81%E6%B3%95.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_FTdJREeflZ4JQ0L3G1dV4723",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
+        "touchedByRequestIds": [
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ]
+      }
+    },
     {
       "name": "README.md",
       "title": "README.md",
       "mimeType": "application/octet-stream",
       "contentType": "document",
-      "size": 1099,
-      "createdAt": 1795448748209,
-      "updatedAt": 1795448748209,
+      "size": 1203,
+      "createdAt": 1794913938819,
+      "updatedAt": 1796016796439,
       "type": "media",
-      "uri": "file:///C:/Users/Administrator/Desktop/hardware-foundations-lab/README.md",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/README.md",
       "_meta": {
-        "sourceTool": "WorkspaceWatcher",
+        "sourceTool": "Edit",
         "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
-        "requestId": "01a2266c0282758099ba17d2a3dc274f",
-        "codebuddy.ai/requestId": "01a2266c0282758099ba17d2a3dc274f",
-        "createdByRequestId": "01a2266c0282758099ba17d2a3dc274f",
+        "requestId": "01a22a83795e758c86407e4169ec99e9",
+        "codebuddy.ai/requestId": "01a22a83795e758c86407e4169ec99e9",
+        "createdByRequestId": "01a22a83795e758c86407e4169ec99e9",
         "touchedByRequestIds": [
-          "01a2266c0282758099ba17d2a3dc274f"
-        ]
+          "01a22a83795e758c86407e4169ec99e9",
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Edit",
+        "toolCallId": "call_00_ET_wQDkLWHJJADF728XoRn93420"
       }
     },
     {
-      "name": "学习启动脚本.md",
-      "title": "学习启动脚本.md",
+      "name": "第31集-回路电流法习题课.md",
+      "title": "第31集-回路电流法习题课.md",
       "mimeType": "application/octet-stream",
       "contentType": "document",
-      "size": 5686,
-      "createdAt": 1795448748864,
-      "updatedAt": 1795448748865,
+      "size": 5496,
+      "createdAt": 1796016402703,
+      "updatedAt": 1796016402703,
       "type": "media",
-      "uri": "file:///C:/Users/Administrator/Desktop/hardware-foundations-lab/%E5%AD%A6%E4%B9%A0%E5%90%AF%E5%8A%A8%E8%84%9A%E6%9C%AC.md",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC31%E9%9B%86-%E5%9B%9E%E8%B7%AF%E7%94%B5%E6%B5%81%E6%B3%95%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_Df7vNpzPcXvvnH51yFuc4554"
+      }
+    },
+    {
+      "name": "第32集-前三章复习一.md",
+      "title": "第32集-前三章复习一.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5244,
+      "createdAt": 1796016402769,
+      "updatedAt": 1796016402769,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC32%E9%9B%86-%E5%89%8D%E4%B8%89%E7%AB%A0%E5%A4%8D%E4%B9%A0%E4%B8%80.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_01_GMJBCAcnmQtW7cKtewtp9595"
+      }
+    },
+    {
+      "name": "第33集-前三章复习二.md",
+      "title": "第33集-前三章复习二.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5022,
+      "createdAt": 1796016402816,
+      "updatedAt": 1796016402817,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC33%E9%9B%86-%E5%89%8D%E4%B8%89%E7%AB%A0%E5%A4%8D%E4%B9%A0%E4%BA%8C.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_02_mrPzdfgWY6cVjip95grU4015"
+      }
+    },
+    {
+      "name": "第34集-前三章复习三-受控源.md",
+      "title": "第34集-前三章复习三-受控源.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5205,
+      "createdAt": 1796016402871,
+      "updatedAt": 1796016402872,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC34%E9%9B%86-%E5%89%8D%E4%B8%89%E7%AB%A0%E5%A4%8D%E4%B9%A0%E4%B8%89-%E5%8F%97%E6%8E%A7%E6%BA%90.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_03_9HaqUcBwWu5WY7k80MNx4765"
+      }
+    },
+    {
+      "name": "第35集-前三章复习四.md",
+      "title": "第35集-前三章复习四.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 6319,
+      "createdAt": 1796016459436,
+      "updatedAt": 1796016788285,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC35%E9%9B%86-%E5%89%8D%E4%B8%89%E7%AB%A0%E5%A4%8D%E4%B9%A0%E5%9B%9B.md",
       "_meta": {
         "sourceTool": "WorkspaceWatcher",
         "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
-        "requestId": "01a2266c0282758099ba17d2a3dc274f",
-        "codebuddy.ai/requestId": "01a2266c0282758099ba17d2a3dc274f",
-        "createdByRequestId": "01a2266c0282758099ba17d2a3dc274f",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
         "touchedByRequestIds": [
-          "01a2266c0282758099ba17d2a3dc274f"
-        ]
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Edit",
+        "toolCallId": "call_00_EWoiSwMHx1YdKMwd4bgH3890"
+      }
+    },
+    {
+      "name": "第36集-叠加定理.md",
+      "title": "第36集-叠加定理.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5560,
+      "createdAt": 1796016459495,
+      "updatedAt": 1796016459495,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC36%E9%9B%86-%E5%8F%A0%E5%8A%A0%E5%AE%9A%E7%90%86.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_01_dn5RBwx9A3Te2kEbHn147558"
+      }
+    },
+    {
+      "name": "第37集-叠加定理习题课.md",
+      "title": "第37集-叠加定理习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4720,
+      "createdAt": 1796016459555,
+      "updatedAt": 1796016459558,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC37%E9%9B%86-%E5%8F%A0%E5%8A%A0%E5%AE%9A%E7%90%86%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_02_Vr9zHWyETq6cXYvgwSJl9858"
+      }
+    },
+    {
+      "name": "第38集-替代定理.md",
+      "title": "第38集-替代定理.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5564,
+      "createdAt": 1796016459622,
+      "updatedAt": 1796016459623,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC38%E9%9B%86-%E6%9B%BF%E4%BB%A3%E5%AE%9A%E7%90%86.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_03_4XwOoElR6w39VcSgmzKq0810"
+      }
+    },
+    {
+      "name": "第39集-戴维南定理.md",
+      "title": "第39集-戴维南定理.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 6089,
+      "createdAt": 1796016459700,
+      "updatedAt": 1796016471510,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC39%E9%9B%86-%E6%88%B4%E7%BB%B4%E5%8D%97%E5%AE%9A%E7%90%86.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_Qdftwmq7V2n5dB7VEPFu7342"
+      }
+    },
+    {
+      "name": "第40集-戴维南定理习题课.md",
+      "title": "第40集-戴维南定理习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5367,
+      "createdAt": 1796016519569,
+      "updatedAt": 1796016519570,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC40%E9%9B%86-%E6%88%B4%E7%BB%B4%E5%8D%97%E5%AE%9A%E7%90%86%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_OESElGAOUsLi7CaQjb5S4474"
+      }
+    },
+    {
+      "name": "第41集-诺顿定理.md",
+      "title": "第41集-诺顿定理.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5287,
+      "createdAt": 1796016519611,
+      "updatedAt": 1796016519614,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC41%E9%9B%86-%E8%AF%BA%E9%A1%BF%E5%AE%9A%E7%90%86.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_01_zwQs63Fu2O2q6ImiP7yW8104"
+      }
+    },
+    {
+      "name": "第42集-诺顿定理习题课.md",
+      "title": "第42集-诺顿定理习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4584,
+      "createdAt": 1796016519665,
+      "updatedAt": 1796016519672,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC42%E9%9B%86-%E8%AF%BA%E9%A1%BF%E5%AE%9A%E7%90%86%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_02_bAYk6STOWgQ9xl9TpNPr6652"
+      }
+    },
+    {
+      "name": "第43集-最大功率传输定理.md",
+      "title": "第43集-最大功率传输定理.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4905,
+      "createdAt": 1796016519736,
+      "updatedAt": 1796016519739,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC43%E9%9B%86-%E6%9C%80%E5%A4%A7%E5%8A%9F%E7%8E%87%E4%BC%A0%E8%BE%93%E5%AE%9A%E7%90%86.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_03_EZP6jmySSSLOesPRExqX2949"
+      }
+    },
+    {
+      "name": "第44集-最大功率习题课.md",
+      "title": "第44集-最大功率习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4630,
+      "createdAt": 1796016519806,
+      "updatedAt": 1796016529358,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC44%E9%9B%86-%E6%9C%80%E5%A4%A7%E5%8A%9F%E7%8E%87%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "WorkspaceWatcher",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Edit",
+        "toolCallId": "call_00_FrMSD8lsIXREnaN5Pu3J1939"
+      }
+    },
+    {
+      "name": "第45集-第四章复习五.md",
+      "title": "第45集-第四章复习五.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4729,
+      "createdAt": 1796016574325,
+      "updatedAt": 1796016574326,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC45%E9%9B%86-%E7%AC%AC%E5%9B%9B%E7%AB%A0%E5%A4%8D%E4%B9%A0%E4%BA%94.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_ArRPpoRHoUXUWQSjEmrb2730"
+      }
+    },
+    {
+      "name": "第46集-第四章复习六.md",
+      "title": "第46集-第四章复习六.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4453,
+      "createdAt": 1796016574371,
+      "updatedAt": 1796016574372,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC46%E9%9B%86-%E7%AC%AC%E5%9B%9B%E7%AB%A0%E5%A4%8D%E4%B9%A0%E5%85%AD.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_Qdftwmq7V2n5dB7VEPFu7342"
+      }
+    },
+    {
+      "name": "第47集-前四章综合练习.md",
+      "title": "第47集-前四章综合练习.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4814,
+      "createdAt": 1796016574425,
+      "updatedAt": 1796016574429,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC47%E9%9B%86-%E5%89%8D%E5%9B%9B%E7%AB%A0%E7%BB%BC%E5%90%88%E7%BB%83%E4%B9%A0.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_02_9hjIM7qaXeqthGoSspTG8657"
+      }
+    },
+    {
+      "name": "第48集-电容元件.md",
+      "title": "第48集-电容元件.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5389,
+      "createdAt": 1796016574500,
+      "updatedAt": 1796016574501,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC48%E9%9B%86-%E7%94%B5%E5%AE%B9%E5%85%83%E4%BB%B6.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_03_U5rtB2okrnO0OKj1mztg0185"
+      }
+    },
+    {
+      "name": "第49集-电感元件.md",
+      "title": "第49集-电感元件.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5121,
+      "createdAt": 1796016574577,
+      "updatedAt": 1796016574581,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC49%E9%9B%86-%E7%94%B5%E6%84%9F%E5%85%83%E4%BB%B6.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_04_xrHsSvI17ccxSb6eELhG7075"
+      }
+    },
+    {
+      "name": "第50集-正弦交流电的基本概念.md",
+      "title": "第50集-正弦交流电的基本概念.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5470,
+      "createdAt": 1796016613402,
+      "updatedAt": 1796016613402,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC50%E9%9B%86-%E6%AD%A3%E5%BC%A6%E4%BA%A4%E6%B5%81%E7%94%B5%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_NuWpjee3tp0HlMKP1ysT2120"
+      }
+    },
+    {
+      "name": "第51集-正弦交流电基本概念习题课.md",
+      "title": "第51集-正弦交流电基本概念习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3480,
+      "createdAt": 1796016613445,
+      "updatedAt": 1796016613448,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC51%E9%9B%86-%E6%AD%A3%E5%BC%A6%E4%BA%A4%E6%B5%81%E7%94%B5%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_01_oJFlFIdHp9pk7SlzqYlH2851"
+      }
+    },
+    {
+      "name": "第52集-正弦量的相量表示.md",
+      "title": "第52集-正弦量的相量表示.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5422,
+      "createdAt": 1796016613498,
+      "updatedAt": 1796016613500,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC52%E9%9B%86-%E6%AD%A3%E5%BC%A6%E9%87%8F%E7%9A%84%E7%9B%B8%E9%87%8F%E8%A1%A8%E7%A4%BA.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_02_2am6OkoVTbSgm67iODeQ3697"
+      }
+    },
+    {
+      "name": "第53集-相量表示法习题课.md",
+      "title": "第53集-相量表示法习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4086,
+      "createdAt": 1796016613569,
+      "updatedAt": 1796016613571,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC53%E9%9B%86-%E7%9B%B8%E9%87%8F%E8%A1%A8%E7%A4%BA%E6%B3%95%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_03_MFvlG6jA3skktTOVdhks7963"
+      }
+    },
+    {
+      "name": "第54集-纯电阻交流电路.md",
+      "title": "第54集-纯电阻交流电路.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4368,
+      "createdAt": 1796016656261,
+      "updatedAt": 1796016656263,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC54%E9%9B%86-%E7%BA%AF%E7%94%B5%E9%98%BB%E4%BA%A4%E6%B5%81%E7%94%B5%E8%B7%AF.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_MBZ4TgSivbbrdKo4eYiE1405"
+      }
+    },
+    {
+      "name": "第55集-纯电阻电路习题课.md",
+      "title": "第55集-纯电阻电路习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 2097,
+      "createdAt": 1796016656320,
+      "updatedAt": 1796016656322,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC55%E9%9B%86-%E7%BA%AF%E7%94%B5%E9%98%BB%E7%94%B5%E8%B7%AF%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_01_gXsevphl8asLI7ghsfA13435"
+      }
+    },
+    {
+      "name": "第56集-纯电感交流电路.md",
+      "title": "第56集-纯电感交流电路.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4577,
+      "createdAt": 1796016656378,
+      "updatedAt": 1796016656383,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC56%E9%9B%86-%E7%BA%AF%E7%94%B5%E6%84%9F%E4%BA%A4%E6%B5%81%E7%94%B5%E8%B7%AF.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_02_X7w2i6MhD3jT809MJ0r71532"
+      }
+    },
+    {
+      "name": "第57集-纯电感电路习题课.md",
+      "title": "第57集-纯电感电路习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 2676,
+      "createdAt": 1796016656451,
+      "updatedAt": 1796016656452,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC57%E9%9B%86-%E7%BA%AF%E7%94%B5%E6%84%9F%E7%94%B5%E8%B7%AF%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_03_SqEQFYb6pzD9Ea7dKu9s0926"
+      }
+    },
+    {
+      "name": "第58集-纯电容交流电路.md",
+      "title": "第58集-纯电容交流电路.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4886,
+      "createdAt": 1796016656534,
+      "updatedAt": 1796016656536,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC58%E9%9B%86-%E7%BA%AF%E7%94%B5%E5%AE%B9%E4%BA%A4%E6%B5%81%E7%94%B5%E8%B7%AF.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_04_sJYXWrKHfY7Zm51Jmy2f0485"
+      }
+    },
+    {
+      "name": "第59集-纯电容电路习题课.md",
+      "title": "第59集-纯电容电路习题课.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3196,
+      "createdAt": 1796016656618,
+      "updatedAt": 1796016656622,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC59%E9%9B%86-%E7%BA%AF%E7%94%B5%E5%AE%B9%E7%94%B5%E8%B7%AF%E4%B9%A0%E9%A2%98%E8%AF%BE.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_05_4lYz3e9paisPsxZXAlNq8410"
+      }
+    },
+    {
+      "name": "第60集-纯RLC电路复习一.md",
+      "title": "第60集-纯RLC电路复习一.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4417,
+      "createdAt": 1796016704633,
+      "updatedAt": 1796016704635,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC60%E9%9B%86-%E7%BA%AFRLC%E7%94%B5%E8%B7%AF%E5%A4%8D%E4%B9%A0%E4%B8%80.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_00_CeQ7qQoyDvfZJUT5jXSy8058"
+      }
+    },
+    {
+      "name": "第61集-纯RLC电路复习二.md",
+      "title": "第61集-纯RLC电路复习二.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4046,
+      "createdAt": 1796016704692,
+      "updatedAt": 1796016704692,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC61%E9%9B%86-%E7%BA%AFRLC%E7%94%B5%E8%B7%AF%E5%A4%8D%E4%B9%A0%E4%BA%8C.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_01_UXUbTp352s09TfWZogZp2511"
+      }
+    },
+    {
+      "name": "第62集-RLC串联电路.md",
+      "title": "第62集-RLC串联电路.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5087,
+      "createdAt": 1796016704747,
+      "updatedAt": 1796016704749,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC62%E9%9B%86-RLC%E4%B8%B2%E8%81%94%E7%94%B5%E8%B7%AF.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_02_PkccWgyL0tRnOFtzXMHw9872"
+      }
+    },
+    {
+      "name": "第63集-RLC串联习题课一.md",
+      "title": "第63集-RLC串联习题课一.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 3821,
+      "createdAt": 1796016704813,
+      "updatedAt": 1796016704821,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC63%E9%9B%86-RLC%E4%B8%B2%E8%81%94%E4%B9%A0%E9%A2%98%E8%AF%BE%E4%B8%80.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_03_9KWemLKG0qkhjmR137mt6738"
+      }
+    },
+    {
+      "name": "第64集-RLC串联习题课二.md",
+      "title": "第64集-RLC串联习题课二.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4136,
+      "createdAt": 1796016704892,
+      "updatedAt": 1796016704894,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC64%E9%9B%86-RLC%E4%B8%B2%E8%81%94%E4%B9%A0%E9%A2%98%E8%AF%BE%E4%BA%8C.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_04_Me7xPOfLwGp3GKnQENJW7380"
+      }
+    },
+    {
+      "name": "第65集-交流功率与功率因数.md",
+      "title": "第65集-交流功率与功率因数.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5564,
+      "createdAt": 1796016744382,
+      "updatedAt": 1796016744383,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC65%E9%9B%86-%E4%BA%A4%E6%B5%81%E5%8A%9F%E7%8E%87%E4%B8%8E%E5%8A%9F%E7%8E%87%E5%9B%A0%E6%95%B0.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_Qdftwmq7V2n5dB7VEPFu7342"
+      }
+    },
+    {
+      "name": "第66集-串联谐振.md",
+      "title": "第66集-串联谐振.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 5067,
+      "createdAt": 1796016744429,
+      "updatedAt": 1796016744430,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC66%E9%9B%86-%E4%B8%B2%E8%81%94%E8%B0%90%E6%8C%AF.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_01_RTjTF4NE7qTwP3TRKdqz4019"
+      }
+    },
+    {
+      "name": "第67集-RLC并联电路.md",
+      "title": "第67集-RLC并联电路.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4362,
+      "createdAt": 1796016744485,
+      "updatedAt": 1796016744486,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC67%E9%9B%86-RLC%E5%B9%B6%E8%81%94%E7%94%B5%E8%B7%AF.md",
+      "_meta": {
+        "sourceTool": "Checkpoint",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "Write",
+        "toolCallId": "call_02_G9z9idUVkFUCaFPBPScQ5326"
+      }
+    },
+    {
+      "name": "第68集-电感线圈与电容并联谐振.md",
+      "title": "第68集-电感线圈与电容并联谐振.md",
+      "mimeType": "application/octet-stream",
+      "contentType": "document",
+      "size": 4308,
+      "createdAt": 1796016744554,
+      "updatedAt": 1796016744556,
+      "type": "media",
+      "uri": "file:///C:/Users/56583/Desktop/hardware-foundations-lab/notes/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86/%E7%AC%AC68%E9%9B%86-%E7%94%B5%E6%84%9F%E7%BA%BF%E5%9C%88%E4%B8%8E%E7%94%B5%E5%AE%B9%E5%B9%B6%E8%81%94%E8%B0%90%E6%8C%AF.md",
+      "_meta": {
+        "sourceTool": "PresentFiles",
+        "ownerConversationId": "46a885ad-1d1a-425c-802e-0fe2c123f572",
+        "requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "codebuddy.ai/requestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "createdByRequestId": "01a22aea0dea7e9cbf02ef2e22db6c2a",
+        "touchedByRequestIds": [
+          "01a22aea0dea7e9cbf02ef2e22db6c2a"
+        ],
+        "codebuddy.ai/toolName": "present_files",
+        "toolCallId": "call_00_Qdftwmq7V2n5dB7VEPFu7342"
       }
     }
   ]
