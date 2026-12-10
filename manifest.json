@@ -1,7 +1,7 @@
 {
   "tool": "wbmigrate",
   "version": 1,
-  "created_at": "2026-12-10T11:45:11+08:00",
+  "created_at": "2026-12-10T17:44:37+08:00",
   "source": {
     "home": "C:\\Users\\56583\\.workbuddy",
     "user_id": "540ddffa-6bca-4ab9-b1be-802e2dda443b",
@@ -146,13 +146,17 @@
     {
       "cwd": "C:/Users/56583/WorkBuddy/2026-12-03-13-43-28",
       "last_opened_at": 1796276608065
+    },
+    {
+      "cwd": "C:\\Users\\56583\\Desktop\\本科毕业证",
+      "last_opened_at": 1796879852982
     }
   ],
   "counts": {
-    "sessions": 26,
-    "spaces": 5,
-    "workspaces": 33,
-    "files": 434
+    "sessions": 27,
+    "spaces": 6,
+    "workspaces": 34,
+    "files": 440
   },
   "sessions": [
     {
@@ -494,6 +498,21 @@
       ]
     },
     {
+      "id": "6ebfc0bb-e7c0-4823-845b-a04f4f31edbb",
+      "cwd": "C:/Users/56583/Desktop/本科毕业证",
+      "encoded": "c-Users-56583-Desktop-本科毕业证",
+      "title": "自考毕业申请受理县区选择问题",
+      "status": "active",
+      "updated_at": 1796880102246,
+      "space_id": "711cf83b-359e-4f0a-9616-8eec7f2a5d98",
+      "files": [
+        "projects/c-Users-56583-Desktop-本科毕业证/6ebfc0bb-e7c0-4823-845b-a04f4f31edbb.jsonl",
+        "projects/c-Users-56583-Desktop-本科毕业证/6ebfc0bb-e7c0-4823-845b-a04f4f31edbb/tool-results/call_7b0a4d8066334e23b6601e00-render-ba4a9126.txt",
+        "projects/c-Users-56583-Desktop-本科毕业证/6ebfc0bb-e7c0-4823-845b-a04f4f31edbb.file-rollback.ndjson",
+        "index/artifact-index/6ebfc0bb-e7c0-4823-845b-a04f4f31edbb.json"
+      ]
+    },
+    {
       "id": "f57f9e96-e185-492b-aa38-8b56bc32fac1",
       "cwd": "C:/Users/56583/Desktop/静脉输液手术数据",
       "encoded": "c-Users-56583-Desktop-静脉输液手术数据",
@@ -608,8 +627,8 @@
       "cwd": "C:/Users/56583/WorkBuddy/2026-11-17-09-55-25",
       "encoded": "c-Users-56583-WorkBuddy-2026-11-17-09-55-25",
       "title": "聊天记录存储位置与跨设备同步",
-      "status": "active",
-      "updated_at": 1796620939915,
+      "status": "working",
+      "updated_at": 1796895819003,
       "space_id": null,
       "files": [
         "projects/c-Users-56583-WorkBuddy-2026-11-17-09-55-25/c946bcfb-2a08-4597-9cac-efe6bbe38f0c.jsonl",
@@ -653,6 +672,7 @@
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v25",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v26",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v27",
+        "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v28",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v3",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v4",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/172b3bfa9a6133e3@v5",
@@ -702,7 +722,8 @@
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/8b2a002d3d479811@v1",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/8b2a002d3d479811@v2",
         "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/8b2a002d3d479811@v3",
-        "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/90543e5c5a59fd32@v2"
+        "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/90543e5c5a59fd32@v2",
+        "index/file-history/c946bcfb-2a08-4597-9cac-efe6bbe38f0c/f88568521db9371c@v2"
       ]
     },
     {
