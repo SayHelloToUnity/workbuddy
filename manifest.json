@@ -1,7 +1,7 @@
 {
   "tool": "wbmigrate",
   "version": 1,
-  "created_at": "2026-12-11T11:45:09+08:00",
+  "created_at": "2026-12-11T17:45:10+08:00",
   "source": {
     "home": "C:\\Users\\56583\\.workbuddy",
     "user_id": "540ddffa-6bca-4ab9-b1be-802e2dda443b",
@@ -150,13 +150,17 @@
     {
       "cwd": "C:\\Users\\56583\\Desktop\\本科毕业证",
       "last_opened_at": 1796879852982
+    },
+    {
+      "cwd": "C:\\Users\\56583\\Desktop\\手术AI功能",
+      "last_opened_at": 1796974525643
     }
   ],
   "counts": {
-    "sessions": 27,
-    "spaces": 6,
-    "workspaces": 34,
-    "files": 440
+    "sessions": 28,
+    "spaces": 7,
+    "workspaces": 35,
+    "files": 446
   },
   "sessions": [
     {
@@ -444,6 +448,23 @@
         "projects/c-Users-56583-Desktop-实训报告/cc2d36b8-779e-498a-97b5-7e03102e366d/tool-results/WebFetch_1_e05096e7-render.txt",
         "projects/c-Users-56583-Desktop-实训报告/cc2d36b8-779e-498a-97b5-7e03102e366d/tool-results/WebSearch_0_c6259025-render.txt",
         "projects/c-Users-56583-Desktop-实训报告/cc2d36b8-779e-498a-97b5-7e03102e366d.file-rollback.ndjson"
+      ]
+    },
+    {
+      "id": "e0969823-85fb-4afc-b2b9-107591a7fb29",
+      "cwd": "C:/Users/56583/Desktop/手术AI功能",
+      "encoded": "c-Users-56583-Desktop-手术AI功能",
+      "title": "在右边添加说明的AI功能方法",
+      "status": "active",
+      "updated_at": 1796974639040,
+      "space_id": "54ab2086-1d29-4ff2-bd2e-693a0ed6a6d9",
+      "files": [
+        "projects/c-Users-56583-Desktop-手术AI功能/e0969823-85fb-4afc-b2b9-107591a7fb29.jsonl",
+        "projects/c-Users-56583-Desktop-手术AI功能/e0969823-85fb-4afc-b2b9-107591a7fb29/tool-results/call_689b00c0a45c43789b7303fd-render-db0ffe29.txt",
+        "projects/c-Users-56583-Desktop-手术AI功能/e0969823-85fb-4afc-b2b9-107591a7fb29/tool-results/call_71ec0f70979a484a9d819a3b-render-b8bbd4ee.txt",
+        "projects/c-Users-56583-Desktop-手术AI功能/e0969823-85fb-4afc-b2b9-107591a7fb29/tool-results/call_aa81928b8f7a4e4b9914cb22-render-3693e26a.txt",
+        "projects/c-Users-56583-Desktop-手术AI功能/e0969823-85fb-4afc-b2b9-107591a7fb29/tool-results/call_dd2297cdc2b74ff6aeff758c-render-e375ce78.txt",
+        "projects/c-Users-56583-Desktop-手术AI功能/e0969823-85fb-4afc-b2b9-107591a7fb29.file-rollback.ndjson"
       ]
     },
     {
